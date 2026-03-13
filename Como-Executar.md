@@ -1,5 +1,3 @@
-# Como Executar
-
 ## Execute o arquivo principal
 
 python main.py
