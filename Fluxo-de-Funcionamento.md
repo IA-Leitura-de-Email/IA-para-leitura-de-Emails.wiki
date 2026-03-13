@@ -1,4 +1,4 @@
-PDF → Extração de Texto → IA → Resposta
+- PDF → Extração de Texto → IA → Resposta
 
 ## Etapas
 
