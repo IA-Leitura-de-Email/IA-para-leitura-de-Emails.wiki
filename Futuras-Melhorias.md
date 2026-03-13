@@ -1,0 +1,6 @@
+- Suporte a todos os produtos
+- Melhor estruturação da base de conhecimento
+- Respostas mais contextualizadas
+- Interface gráfica
+- Leitura seletiva de diretórios
+- Leitura de Imagens
